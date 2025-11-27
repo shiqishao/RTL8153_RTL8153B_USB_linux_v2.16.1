@@ -13,4 +13,6 @@ https://github.com/shiqishao/RTL8153_RTL8153B_USB_linux_v2.16.1/tree/v2.18.1
 https://github.com/shiqishao/RTL8153_RTL8153B_USB_linux_v2.16.1/tree/v2.19.2
 ## v2.20.1
 https://github.com/shiqishao/RTL8153_RTL8153B_USB_linux_v2.16.1/tree/v2.20.1
+## v2.21.4
+https://github.com/shiqishao/RTL8153_RTL8153B_USB_linux_v2.16.1/tree/v2.21.4
 # You can download from https://www.realtek.com/Download/List?cate_id=585
